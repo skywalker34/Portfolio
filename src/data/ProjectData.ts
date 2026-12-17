@@ -1,3 +1,5 @@
+import capstoneImage from "../assets/Capstone.gif";
+
 export type Project = {
   title: string;
   description: string;
@@ -10,7 +12,7 @@ export const projects: Project[] = [
   {
     title: "Capstone Project - Out Of Time",
     description: "Flight simulator inspired by Star Wars, with some physics feature.",
-    image: "src/assets/Capstone.gif",
+    image: capstoneImage,
     technologies: ["Unreal Engine", "Blueprint", "C++"],
     url: "https://github.com/username/repository",
   },

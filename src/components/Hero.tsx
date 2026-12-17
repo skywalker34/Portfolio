@@ -1,4 +1,5 @@
 import { FaGithub, FaLinkedin } from "react-icons/fa";
+import profileImage from "../assets/me.jpg";
 
 function Hero() {
     return (
@@ -51,7 +52,7 @@ function Hero() {
 
                     {/* Profile Image */}
                     <img
-                        src="/src/assets/me.jpg"
+                        src={profileImage}
                         alt="Vincent"
                         className="w-80 h-80 object-cover object-[50%_15%] rounded-full shrink-0"
                     />
