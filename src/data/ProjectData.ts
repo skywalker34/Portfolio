@@ -14,7 +14,7 @@ export const projects: Project[] = [
     description: "Flight simulator inspired by Star Wars, with some physics feature.",
     image: capstoneImage,
     technologies: ["Unreal Engine", "Blueprint", "C++"],
-    url: "https://github.com/username/repository",
+    url: "https://skywalker34.itch.io/out-of-time",
   },
   {
     title: "PathFinding3D",
@@ -28,7 +28,7 @@ export const projects: Project[] = [
     description: "A game where players have to defend the planet by deploying the fleets in different position",
     image: "https://opengraph.githubassets.com/1/username/repository",
     technologies: ["Unreal Engine", "Blueprint", "C++"],
-    url: "https://github.com/username/repository",
+    url: "https://github.com/skywalker34/Midstone-Project",
   },
   {
     title: "Possession Protocol",
