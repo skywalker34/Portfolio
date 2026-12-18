@@ -1,5 +1,3 @@
-import { GraduationCap } from "lucide-react";
-
 const education = [
   {
     degree: "Advanced Diploma in Game Programming",
