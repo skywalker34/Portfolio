@@ -5,10 +5,7 @@ function Footer() {
   return (
     <footer className="bg-neutral-900 py-8">
       <div className="max-w-7xl mx-auto px-8">
-
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
-
-          {/* Left Side */}
           <div className="text-center md:text-left">
             <h3 className="text-lg font-bold">
               Vincent Hsieh
@@ -24,7 +21,6 @@ function Footer() {
             </div>
           </div>
 
-          {/* Right Side */}
           <div className="flex flex-col items-center md:items-end gap-3">
 
             <div className="flex gap-4">

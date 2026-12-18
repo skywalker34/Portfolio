@@ -28,13 +28,8 @@ function Education() {
           {education.map((item) => (
             <div
               key={item.school}
-              className="bg-neutral-700 rounded-xl p-8"
             >
               <div className="flex items-start gap-4">
-                <div className="bg-neutral-600 p-3 rounded-lg">
-                  <GraduationCap size={24} />
-                </div>
-
                 <div className="flex-1">
                   <h3 className="text-xl font-bold">
                     {item.degree}
