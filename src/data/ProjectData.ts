@@ -63,5 +63,33 @@ export const projects: Project[] = [
       "Developed the shooting UI to provide players with visual feedback.",
     ],
     url: "https://marwan-e.itch.io/possession-protocol",
+  },
+  {
+    title: "SpellzBoozled",
+    description:
+      "Global Game Jam - Make Me Laugh.",
+    image:
+      "https://img.itch.zone/aW1nLzE0ODcxOTg2LnBuZw==/315x250%23c/LN1H%2F%2F.png",
+    technologies: ["Unity", "C#"],
+    responsibilities: [
+      "Led the development team during Global Game Jam.",
+      "Primarily responsible for programming and implementing gameplay features.",
+      "Coordinated development tasks and collaborated with team members.",
+    ],
+    url: "https://skywalker34.itch.io/spellzboozled",
+  },
+  {
+    title: "COVID KILLER",
+    description:
+      "My first Unity game, independently developed as a third-person shooter where players avoid and destroy viruses.",
+    image:
+      "https://img.itch.zone/aW1nLzYzNDc5MzYucG5n/315x250%23c/YMRjm0.png",
+    technologies: ["Unity", "C#"],
+    responsibilities: [
+      "Independently developed my first Unity game using C#.",
+      "Implemented third-person shooting mechanics.",
+      "Developed gameplay systems and enemy AI.",
+    ],
+    url: "https://skywalker34.itch.io/covid-killer",
   }
 ];

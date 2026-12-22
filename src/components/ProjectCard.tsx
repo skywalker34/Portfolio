@@ -22,7 +22,7 @@ function ProjectCard({
       className={`block flex flex-col md:flex-row ${
         reverse ? "md:flex-row-reverse" : ""
       } bg-neutral-700 rounded-xl overflow-hidden
-      min-h-[450px]
+      h-[450px]
       transition-transform duration-300 ease-in-out
       hover:scale-[1.04]`}
     >
